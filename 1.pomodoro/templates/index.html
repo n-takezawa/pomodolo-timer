@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <h1>Pomodoro Timer</h1>
+      <p>段階0: Flaskのテンプレート配信と静的ファイル配信の確認画面</p>
+      <button id="ping-button" type="button">JS読込チェック</button>
+      <p id="ping-result" aria-live="polite"></p>
+    </main>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+  </body>
+</html>
